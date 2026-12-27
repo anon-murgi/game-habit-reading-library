@@ -1,0 +1,272 @@
+[
+  {
+    "title": "Good Habits, Bad Habits",
+    "authors": "Wendy Wood",
+    "year": 2019,
+    "publisher": "Macmillan, UK edition",
+    "track": "T1",
+    "why": "Connects context, repetition and automaticity to practical habit design without treating engagement as proof of habit.",
+    "source_url": "https://openlibrary.org/books/OL28208864M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Tiny Habits",
+    "authors": "B. J. Fogg",
+    "year": 2019,
+    "publisher": "Ebury Publishing, UK edition",
+    "track": "T1",
+    "why": "Offers a practitioner method for reducing action difficulty and attaching small behaviors to existing cues.",
+    "source_url": "https://openlibrary.org/books/OL35844925M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "The Power of Habit",
+    "authors": "Charles Duhigg",
+    "year": 2012,
+    "publisher": "Random House",
+    "track": "T1",
+    "why": "An accessible introduction; check its popular explanations against the primary habit-science papers.",
+    "source_url": "https://www.penguinrandomhouse.com/books/202855/the-power-of-habit-by-charles-duhigg/9780679603856/",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness",
+    "authors": "Richard M. Ryan; Edward L. Deci",
+    "year": 2017,
+    "publisher": "The Guilford Press",
+    "track": "T1",
+    "why": "Provides the academic foundation for autonomy, competence and relatedness before applying them to retention design.",
+    "source_url": "https://www.guilford.com/books/Self-Determination-Theory/Ryan-Deci/9781462538966?promo=EMST1504",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Glued to Games: How Video Games Draw Us In and Hold Us Spellbound",
+    "authors": "Scott Rigby; Richard M. Ryan",
+    "year": 2011,
+    "publisher": "Praeger / Bloomsbury",
+    "track": "T1",
+    "why": "Applies psychological need satisfaction to the appeal and risks of video-game engagement.",
+    "source_url": "https://www.bloomsbury.com/us/glued-to-games-9780313362248/",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Flow: The Psychology of Optimal Experience",
+    "authors": "Mihaly Csikszentmihalyi",
+    "year": 1990,
+    "publisher": "Harper & Row",
+    "track": "T1",
+    "why": "Explains concentrated enjoyment; distinguish flow during play from returning on another day.",
+    "source_url": "https://openlibrary.org/books/OL2218671M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Schedules of Reinforcement",
+    "authors": "C. B. Ferster; B. F. Skinner",
+    "year": 1957,
+    "publisher": "Appleton-Century-Crofts; later Foundation reprints",
+    "track": "T1",
+    "why": "The experimental foundation for reinforcement schedules, whose transfer from animal studies to game systems needs separate evidence.",
+    "source_url": "https://openlibrary.org/books/OL19830344M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "The Psychology of Video Games",
+    "authors": "Celia Hodent",
+    "year": 2021,
+    "publisher": "Routledge, first-edition copyright year",
+    "track": "T1",
+    "why": "A concise overview of game psychology, player benefits, problematic use and ethical questions.",
+    "source_url": "https://www.routledge.com/The-Psychology-of-Video-Games/Hodent/p/book/9781003045670",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "The Gamer’s Brain: How Neuroscience and UX Can Impact Video Game Design",
+    "authors": "Celia Hodent",
+    "year": 2026,
+    "publisher": "CRC Press, second edition",
+    "track": "T2",
+    "why": "Connects cognition, usability, onboarding, player research and ethical game UX; this guide selects the newer publisher-listed edition.",
+    "source_url": "https://www.routledge.com/The-Gamers-Brain-How-Neuroscience-and-UX-Can-Impact-Video-Game-Design/Hodent/p/book/9781003199519",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Getting Gamers: The Psychology of Video Games and Their Impact on the People Who Play Them",
+    "authors": "Jamie Madigan",
+    "year": 2015,
+    "publisher": "Rowman & Littlefield / Bloomsbury",
+    "track": "T2",
+    "why": "Introduces achievements, competition, virtual rewards and continued spending through readable psychological examples.",
+    "source_url": "https://www.bloomsbury.com/us/getting-gamers-9798881852184/",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "The Pyramid of Game Design: Designing, Producing and Launching Service Games",
+    "authors": "Nicholas Lovell",
+    "year": 2019,
+    "publisher": "CRC Press, publisher copyright year",
+    "track": "T2",
+    "why": "A practitioner framework for connecting repeat play, service design and sustainable business models.",
+    "source_url": "https://www.routledge.com/The-Pyramid-of-Game-Design-Designing-Producing-and-Launching-Service/Lovell/p/book/9780429444630",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Running a Successful Live Service Game: Live Outside of Game Updates",
+    "authors": "Sergei Vasiuk with Vlad Dubrovskyi",
+    "year": 2025,
+    "publisher": "CRC Press, first-edition copyright year",
+    "track": "T2",
+    "why": "Provides explicit live-operations, event and personalization frameworks to compare with the catalog’s empirical evidence.",
+    "source_url": "https://www.routledge.com/Running-a-Successful-Live-Service-Game-Live-Outside-of-Game-Updates/Vasiuk-Dubrovskyi/p/book/9781032718200",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Game Analytics: Maximizing the Value of Player Data",
+    "authors": "Magy Seif El-Nasr; Anders Drachen; Alessandro Canossa (editors)",
+    "year": 2013,
+    "publisher": "Springer",
+    "track": "T3",
+    "why": "A broad reference for player telemetry, analytical methods and decisions that require more than descriptive retention curves.",
+    "source_url": "https://openlibrary.org/books/OL27040609M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Games User Research",
+    "authors": "Anders Drachen; Pejman Mirza-Babaei; Lennart Nacke (editors)",
+    "year": 2018,
+    "publisher": "Oxford University Press",
+    "track": "T3",
+    "why": "Helps combine observation, interviews and experiments with telemetry rather than relying on a single engagement metric.",
+    "source_url": "https://openlibrary.org/books/OL27369013M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Game Research Methods: An Overview",
+    "authors": "Petri Lankoski; Staffan Björk (editors)",
+    "year": 2015,
+    "publisher": "ETC Press",
+    "track": "T3",
+    "why": "A methods reference spanning qualitative, quantitative and mixed approaches; especially useful when planning a mechanism study.",
+    "source_url": "https://petrilankoski.com/2015/04/08/game-research-methods-an-overview-edited-by-lankoski-bjork/",
+    "legal_free_edition": "OA-BOOK: [editor confirms a Creative Commons free PDF](https://petrilankoski.com/2015/04/08/game-research-methods-an-overview-edited-by-lankoski-bjork/). The old CMU download now redirects; direct PDF resolution remains pending."
+  },
+  {
+    "title": "Free-to-Play: Making Money From Games You Give Away",
+    "authors": "Will Luton",
+    "year": 2013,
+    "publisher": "New Riders",
+    "track": "T4",
+    "why": "Introduces the commercial logic of free-to-play; treat its advice as practitioner guidance rather than causal evidence.",
+    "source_url": "https://openlibrary.org/books/OL26709040M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Hooked: How to Build Habit-Forming Products",
+    "authors": "Nir Eyal",
+    "year": 2014,
+    "publisher": "Portfolio",
+    "track": "T4",
+    "why": "A useful product-design vocabulary to critique against habit measurement, player autonomy and the harm literature.",
+    "source_url": "https://www.penguinrandomhouse.com/books/317898/hooked-by-nir-eyal/",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Addiction by Design: Machine Gambling in Las Vegas",
+    "authors": "Natasha Dow Schüll",
+    "year": 2012,
+    "publisher": "Princeton University Press",
+    "track": "T5",
+    "why": "An ethnographic account of machine gambling; useful for ethical comparison while keeping gambling distinct from video games.",
+    "source_url": "https://openlibrary.org/books/OL25214727M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Irresistible",
+    "authors": "Adam Alter",
+    "year": 2017,
+    "publisher": "Penguin Press",
+    "track": "T5",
+    "why": "A popular overview of compulsive technology use; verify specific game claims through the primary studies.",
+    "source_url": "https://openlibrary.org/books/OL27234383M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Evil by Design: Interaction Design to Lead Us into Temptation",
+    "authors": "Chris Nodder",
+    "year": 2013,
+    "publisher": "Wiley",
+    "track": "T5",
+    "why": "Makes persuasive interface techniques concrete and supplies examples for a design-review risk checklist.",
+    "source_url": "https://openlibrary.org/books/OL26838235M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Persuasive Technology: Using Computers to Change What We Think and Do",
+    "authors": "B. J. Fogg",
+    "year": 2003,
+    "publisher": "Morgan Kaufmann / Elsevier",
+    "track": "T6",
+    "why": "The foundational captology framework, including the ethical implications of computer-mediated persuasion.",
+    "source_url": "https://shop.elsevier.com/books/persuasive-technology/fogg/978-1-55860-643-2",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Designing for Behavior Change",
+    "authors": "Stephen Wendel",
+    "year": 2020,
+    "publisher": "O’Reilly Media, second edition",
+    "track": "T6",
+    "why": "Connects behavioral diagnosis to intervention design, measurement and experimentation.",
+    "source_url": "https://www.oreilly.com/library/view/designing-for-behavior/9781492056027/",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Actionable Gamification",
+    "authors": "Yu-kai Chou",
+    "year": 2015,
+    "publisher": "CreateSpace Independent Publishing Platform, selected edition",
+    "track": "T6",
+    "why": "A practitioner taxonomy for generating mechanism hypotheses; it does not replace controlled evidence.",
+    "source_url": "https://openlibrary.org/books/OL34312961M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Gamification by Design",
+    "authors": "Gabe Zichermann; Christopher Cunningham",
+    "year": 2011,
+    "publisher": "O’Reilly Media",
+    "track": "T6",
+    "why": "An early practitioner approach to points, status and progression, useful as a historical contrast with later empirical reviews.",
+    "source_url": "https://openlibrary.org/books/OL25254307M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "The Gamification of Learning and Instruction",
+    "authors": "Karl M. Kapp",
+    "year": 2012,
+    "publisher": "Pfeiffer",
+    "track": "T6",
+    "why": "Connects game elements to learning design and makes transfer assumptions explicit.",
+    "source_url": "https://openlibrary.org/books/OL25121980M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Persuasive Games: The Expressive Power of Videogames",
+    "authors": "Ian Bogost",
+    "year": 2007,
+    "publisher": "MIT Press",
+    "track": "T6",
+    "why": "Introduces procedural rhetoric as a way to examine how a game system communicates values and arguments.",
+    "source_url": "https://openlibrary.org/books/OL22758214M",
+    "legal_free_edition": "No complete legal free edition verified in this run."
+  },
+  {
+    "title": "Game Production Studies",
+    "authors": "Olli Sotamaa; Jan Švelch (editors)",
+    "year": 2021,
+    "publisher": "Amsterdam University Press",
+    "track": "T6",
+    "why": "Adds production and monetization context, including who creates microtransactions and how regulation affects development.",
+    "source_url": "https://gameproductionstudies.fsv.cuni.cz/2021/03/18/game-production-studies-edited-collection/",
+    "legal_free_edition": "OA-BOOK: [OAPEN edition](https://library.oapen.org/handle/20.500.12657/47043), confirmed by the editors’ university. Direct PDF download unresolved in this run."
+  }
+]
